@@ -1,6 +1,6 @@
 <h2>Blacksmith Introductions</h2>
 
-**Blacksmith**: Oi lassie. What brings ya ere?
+**Blacksmith**: Oi laddie. What brings ya ere?
 
 **Blacksmith**: Ey, what do you want.
 
@@ -15,10 +15,40 @@
 
 **Player**: What is your favor?
 
-**Blacksmith**: Ey, some wolves come Durin’ the night, and rip my materials apart. I need you to take care of them for me, they nest somewhere in the woods out back.
+      **Blacksmith**: Ey, some wolves come Durin’ the night, and rip my materials apart. I need you to take care of them for me, they nest somewhere in the woods out back.
 
-**Blacksmith**: Ey, some wolves come Durin’ the night, and destroy me shop quite of’en. I need you to take care of them for me, they nest somewhere in the woods out back.
+      **Blacksmith**: Ey, some wolves come Durin’ the night, and destroy me shop quite of’en. I need you to take care of 
+      them for me, they nest somewhere in the woods out back.
 
-**Player**: If it’s a wolf you want, a wolf you’ll get.
+     <h2>Woodland Assassin Introductions</h2>
 
-**Player**: I’ll come back later some other time.
+ **Player**: If it’s a wolf you want, a wolf you’ll get.
+
+      **Player**: I’ll come back later some other time.
+
+      **Assassin**: Did you go barking up the wrong tree?
+
+      **Player**: I’m looking for a job
+
+      **Assassin**: Which one
+
+      **Player**: The best
+
+      **Assassin**: Kill the mayor
+
+      **Player**: How?
+
+      **Assassin**: There be of guards down south o here. Follow them to their camp and then kill them all. Look for the 
+      Guard Trainer. He has the key to the guards quarters. I need the key. Would you do it?
+
+      **Player**: Consider it done. 
+
+   <h3>Woodland Assassin On Quest Completion</h3>
+
+      **Player**: I have the key
+
+      **Assassin**: Aye Laddie. The other half of the guards are surrounding the town. Kill them off before you proceed       
+      into the Town. 
+
+      **Player**: Understood
+
