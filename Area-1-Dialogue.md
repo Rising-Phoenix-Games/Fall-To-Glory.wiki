@@ -47,6 +47,7 @@
       Guard Trainer. He has the key to the guards quarters. I need the key. Would you do it?
 
       **Player**: Consider it done. 
+      **Player**: His death should be done later
 
    <h3>Woodland Assassin On Quest Completion</h3>
 
