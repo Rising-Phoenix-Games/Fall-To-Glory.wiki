@@ -1,4 +1,4 @@
-<h2>Introductions</h2>
+<h2>Blacksmith Introductions</h2>
 
 **Blacksmith**: Oi lassie. What brings ya ere?
 
@@ -7,7 +7,7 @@
 **Blacksmith**: Oi mate, what do you need.
 
 
-<h2>Quest lines</h2>
+<h2>Blacksmith Quest lines</h2>
 
 **Player**: I hear you know the way to the assassins guild.
 
