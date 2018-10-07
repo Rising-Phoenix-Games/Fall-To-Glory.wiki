@@ -22,7 +22,7 @@
 
 
 
-     <h2>Woodland Assassin Introductions</h2>
+<h2>Woodland Assassin Introductions</h2>
 
  **Player**: If it’s a wolf you want, a wolf you’ll get.
 
