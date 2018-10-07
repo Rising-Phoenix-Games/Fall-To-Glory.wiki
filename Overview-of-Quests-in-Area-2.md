@@ -6,7 +6,7 @@
 
 ### Rocky Outpost
 
-*    Through the Mountain Hole - Find the way through the mountain hole
+*    Through the Mountain Tunnel - Find the way through the mountain tunnel
 *    Missing Rookie - Kill the Guards in the Training Grounds	
 *    Another Way - Find another way into the Under Town Grounds
 *    Frost is Coming - travel to icy roads and discover the guarded way to area 3
