@@ -25,6 +25,6 @@
 ## Unordered
 
 * Treecutter's Dialema - Defend the lumberjack's cabin from the waves of enemies 
-* A Guide to the Wild - Deliver Notes on monsters from The Shady Outpost Beastmaster to the Rocky Outpost Beastmaster\
+* A Guide to the Wild - Deliver Notes on monsters from The Shady Outpost Beastmaster to the Rocky Outpost Beastmaster
 
 ![A map of Area 1](https://github.com/BurningSunGames/firstGame/blob/master/Story/Story4Wiki/Area%201.png)
