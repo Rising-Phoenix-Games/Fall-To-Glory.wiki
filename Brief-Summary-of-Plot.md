@@ -12,7 +12,7 @@
 ## Area 1:
 
      [insert main character name here] becomes Mercenary and is paid to go kill the Mayor  
-
+     https://github.com/BurningSunGames/firstGame/wiki/Overview-of-Quests-in-Area-1
 ## Area 2:
 
      [insert main character name here] goes to the rocky area for another job. (Note: Start showing his lust for money & power)
