@@ -12,11 +12,11 @@
 ## Area 1:
 
      [insert main character name here] becomes Mercenary and is paid to go kill the Mayor  
-     https://github.com/BurningSunGames/firstGame/wiki/Overview-of-Quests-in-Area-1
+     ![Overview of Quests in Area 1](https://github.com/BurningSunGames/firstGame/wiki/Overview-of-Quests-in-Area-1)
 ## Area 2:
 
      [insert main character name here] goes to the rocky area for another job. (Note: Start showing his lust for money & power)
-     https://github.com/BurningSunGames/firstGame/wiki/Overview-of-Quests-in-Area-2
+     ![Overview of Quests in Area 2](https://github.com/BurningSunGames/firstGame/wiki/Overview-of-Quests-in-Area-2)
 ## Are 3:
 
     [insert main character name here] goes to the cold area and ends up teaming up with some other dude and his resistance army (against the king) to siege the castle of the Ice Mage
