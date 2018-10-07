@@ -1,10 +1,10 @@
 <h2>Blacksmith Introductions</h2>
 
-**Blacksmith**: Oi laddie. What brings ya ere?
+      **Blacksmith**: Oi laddie. What brings ya ere?
 
-**Blacksmith**: Ey, what do you want.
+      **Blacksmith**: Ey, what do you want.
 
-**Blacksmith**: Oi mate, what do you need.
+      **Blacksmith**: Oi mate, what do you need.
 
 
 <h2>Blacksmith Quest lines</h2>
@@ -24,7 +24,7 @@
 
 <h2>Woodland Assassin Introductions</h2>
 
- **Player**: If it’s a wolf you want, a wolf you’ll get.
+      **Player**: If it’s a wolf you want, a wolf you’ll get.
 
       **Player**: I’ll come back later some other time.
 
