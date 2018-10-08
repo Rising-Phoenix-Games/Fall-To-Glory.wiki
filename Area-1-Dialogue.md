@@ -108,4 +108,5 @@
 **Merchant**: Very well Traveler! May your journies be pleasant!
   
 *if player goes back to town*
+
 **Children**: Mister! Mister! Do you have some coin to spare?
