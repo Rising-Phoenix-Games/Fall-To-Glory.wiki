@@ -81,6 +81,7 @@
 **Merchant**: Armor Man! Yes, you. I give coin for you if you help me through. Will you help?
   
 **Player**: You've got yourself a deal
+
 **Player**: Not today, don't expect me back
   
 **Player**: Your path is clear
@@ -88,9 +89,11 @@
 **Merchant**: I need escort. I give more coin
   
 **Player**: Sure
+
 **Player**: Goodbye
   
 **Merchant**: Excellent!
+
 **Merchant**: And your name?
   
 **Player**: I am just a humble traveler
