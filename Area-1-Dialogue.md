@@ -77,59 +77,57 @@
   
     **Assassin**: And Lad? Luck be with you.
 
+    <h2>Starving* Children</h2>
   
+    **Children**: Mister! Mister! Got coin to spare? or munch to snack on?
   
-  **Children**: Mister! Mister! Got coin to spare? or munch to snack on?
+    **Player**: Ignore
+    **Player**: Not now kiddo, but wait a second. I'll be back
   
-  **Player**: Ignore
-  **Player**: Not now kiddo, but wait a second. I'll be back
+    **Guard**: State yer beeswax, scum
+   
+    **Player**: Scum? You must be looking at the reflection in my armor
   
-  **Guard**: State yer beeswax, scum
+    **Guard**: That's it. You're not walzing past without some ruff and tustle
   
-  **Player**: Scum? You must be looking at the reflection in my armor
+    **Merchant**: Let me through
   
-  **Guard**: That's it. You're not walzing past without some ruff and tustle
-
+    **Guard**: You're not coming through. You only have papers for here
   
+    **Merchant**: I would if you had not taken them
   
-  **Merchant**: Let me through
+    **Guard**: Your imagination gets the better of you
   
-  **Guard**: You're not coming through. You only have papers for here
+    **Merchant**: Would some cold coin sweeten the deal?
   
-  **Merchant**: I would if you had not taken them
+    **Guard**: Get going. Your life is soon on the line
   
-  **Guard**: Your imagination gets the better of you
+    **Merchant**: Armor Man! Yes, you. I give coin for you if you help me through. Will you help?
   
-  **Merchant**: Would some cold coin sweeten the deal?
+    **Player**: You've got yourself a deal
+    **Player**: Not today, don't expect me back
   
-  **Guard**: Get going. Your life is soon on the line
+    **Player**: Your path is clear
   
-  **Merchant**: Armor Man! Yes, you. I give coin for you if you help me through. Will you help?
+    **Merchant**: I need escort. I give more coin
   
-  **Player**: You've got yourself a deal
-  **Player**: Not today, don't expect me back
+    **Player**: Sure
+    **Player**: Goodbye
   
-  **Player**: Your path is clear
+    **Merchant**: Excellent!
+    **Merchant**: And your name?
   
-  **Merchant**: I need escort. I give more coin
+    **Player**: I am just a humble traveler
   
-  **Player**: Sure
-  **Player**: Goodbye
+    **Merchant**: Very well Traveler! May you live in interesting times!
   
-  **Merchant**: Excellent!
-  **Merchant**: And your name?
+    **Player**: We've arrived.
   
-  **Player**: I am just a humble traveler
+    **Merchant**: I see that we have. Here is your reward
   
-  **Merchant**: Very well Traveler! May you live in interesting times!
+    **Merchant**: And your name?
   
-  **Player**: We've arrived.
+    **Player**: I am just a humble traveler
   
-  **Merchant**: I see that we have. Here is your reward
-  
-  **Merchant**: And your name?
-  
-  **Player**: I am just a humble traveler
-  
-  **Merchant**: Very well Traveler! May your journies be pleasant!
+    **Merchant**: Very well Traveler! May your journies be pleasant!
   
