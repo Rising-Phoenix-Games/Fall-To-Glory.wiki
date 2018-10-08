@@ -1,81 +1,57 @@
-<h3>Blacksmith Introductions</h3>
+<h1>Blacksmith</h1>
 
-      **Blacksmith**: Oi laddie. What brings ya ere?
+<h2>Introductions</h2>
 
-      **Blacksmith**: Ey, what do you want.
+**Blacksmith**: Oi lassie. What brings ya ere?
 
-      **Blacksmith**: Oi mate, what do you need.
+**Blacksmith**: Ey, what do you want.
 
-
-<h3>Blacksmith Quest lines</h3>
-
-      **Player**: I hear you know the way to the assassins guild.
-
-      **Blacksmith**: I’ve got so many words to say, but I wont say ‘em till you do me a favor.
-
-      **Player**: What is your favor?
-
-      **Blacksmith**: Ey, some wolves come Durin’ the night, and rip my materials apart. I need you to take care of them for me, they nest somewhere in the woods out back.
-
-      **Blacksmith**: Ey, some wolves come Durin’ the night, and destroy me shop quite of’en. I need you to take care of 
-      them for me, they nest somewhere in the woods out back.
-
-      **Player**: If it’s a wolf you want, a wolf you’ll get.
-
-      **Player**: I’ll come back later some other time.
+**Blacksmith**: Oi mate, what do you need.
 
 
-<h3>Woodland Assassin Introductions</h3>
+<h2>Quest lines</h2>
 
+**Player**: I hear you know the way to the assassins guild.
 
+**Blacksmith**: I’ve got so many words to say, but I wont say ‘em till you do me a favor.
 
-      **Assassin**: Did you go barking up the wrong tree?
+**Player**: What is your favor?
 
-      **Player**: I’m looking for a job
+**Blacksmith**: Ey, some wolves come Durin’ the night, and rip my materials apart. I need you to take care of them for me, they nest somewhere in the woods out back.
 
-      **Assassin**: Which one
+**Blacksmith**: Ey, some wolves come Durin’ the night, and destroy me shop quite of’en. I need you to take care of them for me, they nest somewhere in the woods out back.
 
-      **Player**: The best
+**Player**: If it’s a wolf you want, a wolf you’ll get.
 
-<h3>Woodland Assassin Quest 1</h3>
+**Player**: I’ll come back later some other time.
 
-      **Assassin**: Kill the mayor
+<h1>Woodland Assasssin</h1>
 
-      **Player**: How?
+<h2>Introductions</h2>
 
-      **Assassin**: There be of guards down south o here. Follow them to their camp and then kill them all. Look for the 
-      Guard Trainer. He has the key to the guards quarters. I need the key. Would you do it?
+**Assassin**: Did you go barking up the wrong tree?
 
-      **Player**: Consider it done. 
-      **Player**: His death should be done later
+**Player**: I’m looking for a job
 
-<h3>Woodland Assassin Quest Part 2</h3>
+**Assassin**: Which one
 
-      **Player**: I have the key
+**Player**: The best
 
-      **Assassin**: Aye Laddie. The other half of the guards are surrounding the town. Kill them off before you proceed       
-      into the Town. 
+**Assassin**: Kill the mayor
 
-      **Player**: Understood
-      **Player**: That knife needs a better wielder
+**Player**: How?
 
-<h3>Woodland Assassin Quest Part 3</h3>
-      
-    **Player**: They are dead
+**Assassin**: There be of guards down south o here. Follow them to their camp and then kill them all. Look for the Guard Trainer. He has the key to the guards quarters. I need the key. Would you do it?
 
-    **Assassin**: All of them?
+**Player**: Consider it done. 
 
-    **Player**:They are ALL dead
+<h2>On Quest Completion</h2>
 
-    **Assassin**: Quickly then, we must attack
+**Player**: I have the key
 
-    **Player**: How many do I have
-  
-    **Assassin**: You've only got yourself. Dya think we would've stood on our wee toes with a standing army aimed to blast? Well if you do you're naught but daft
-  
-    **Player**: Cool off, It'll be done by dawn
-  
-    **Assassin**: And Lad? Luck be with you.
+**Assassin**: Aye Laddie. The other half of the guards are surrounding the town. Kill them off before you proceed into the Town. 
+
+**Player**: Understood
 
 <h2>Starving* Children</h2>
   
