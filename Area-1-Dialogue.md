@@ -77,7 +77,7 @@
   
     **Assassin**: And Lad? Luck be with you.
 
-    <h2>Starving* Children</h2>
+<h2>Starving* Children</h2>
   
     **Children**: Mister! Mister! Got coin to spare? or munch to snack on?
   
