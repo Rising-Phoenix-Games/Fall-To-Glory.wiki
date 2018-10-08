@@ -107,7 +107,7 @@
   
 **Merchant**: And your name?
   
-**Player**: I am just a humble traveler
+**Player**: I am just a traveler
   
 **Merchant**: Very well Traveler! May your journies be pleasant!
   
@@ -115,4 +115,26 @@
 
 **Children**: Mister! Mister! Do you have some coin to spare?
 
-**Player**:Give Coin? y/n
+**Player**: Give Coin? y/n
+
+<h2>Lumberjack</h2>
+
+**Lumberjack**: GOD YER MOTHER BE PAYING FOR THIS. YOU AINT GETTING NUTTIN OF ME! STRIKE ALL YOU CAN! I DARE YOU!
+
+**Player**: You seem angered
+
+**Lumberjack**: God hates me laddie.
+
+**Player**: Seems bad. Can I help?
+
+**Lumberjack**: Just what I need. Other's charity's what drove me to this mess.
+
+**Player**: Give me an axe and it wouldn't be charity
+
+**Lumberjack**: Defend my home for seven days lad. You best be deserving of that axe
+
+**Player**: In seven days we will see
+
+**Player**: The week is up, and I need pay
+
+**Lumberjack** Aye laddie. Off with you then
