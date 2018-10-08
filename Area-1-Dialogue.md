@@ -1,4 +1,4 @@
-<h2>Blacksmith Introductions</h2>
+<h3>Blacksmith Introductions</h3>
 
       **Blacksmith**: Oi laddie. What brings ya ere?
 
@@ -7,7 +7,7 @@
       **Blacksmith**: Oi mate, what do you need.
 
 
-<h2>Blacksmith Quest lines</h2>
+<h3>Blacksmith Quest lines</h3>
 
       **Player**: I hear you know the way to the assassins guild.
 
@@ -25,7 +25,7 @@
       **Player**: I’ll come back later some other time.
 
 
-<h2>Woodland Assassin Introductions</h2>
+<h3>Woodland Assassin Introductions</h3>
 
 
 
@@ -37,7 +37,7 @@
 
       **Player**: The best
 
-<h2>Woodland Assassin Quest 1</h2>
+<h3>Woodland Assassin Quest 1</h3>
 
       **Assassin**: Kill the mayor
 
@@ -70,3 +70,75 @@
       **Assassin**: Quickly then, we must attack
 
       **Player**: 
+  **Player**: They are dead
+
+  **Assassin**: All of them?
+
+  **Player**:They are ALL dead
+
+  **Assassin**: Quickly then, we must attack
+
+  **Player**: How many do I have
+  
+  **Assassin**: You've only got yourself. Dya think we would've stood on our wee toes with a standing army aimed to blast? Well if you do you're naught but daft
+  
+  **Player**: Cool off, It'll be done by dawn
+  
+  **Assassin**: And Lad? Luck be with you.
+
+  
+  
+  **Children**: Mister! Mister! Got coin to spare? or munch to snack on?
+  
+  **Player**: Ignore
+  **Player**: Not now kiddo, but wait a second. I'll be back
+  
+  **Guard**: State yer beeswax, scum
+  
+  **Player**: Scum? You must be looking at the reflection in my armor
+  
+  **Guard**: That's it. You're not walzing past without some ruff and tustle
+
+  
+  
+  **Merchant**: Let me through
+  
+  **Guard**: You're not coming through. You only have papers for here
+  
+  **Merchant**: I would if you had not taken them
+  
+  **Guard**: Your imagination gets the better of you
+  
+  **Merchant**: Would some cold coin sweeten the deal?
+  
+  **Guard**: Get going. Your life is soon on the line
+  
+  **Merchant**: Armor Man! Yes, you. I give coin for you if you help me through. Will you help?
+  
+  **Player**: You've got yourself a deal
+  **Player**: Not today, don't expect me back
+  
+  **Player**: Your path is clear
+  
+  **Merchant**: I need escort. I give more coin
+  
+  **Player**: Sure
+  **Player**: Goodbye
+  
+  **Merchant**: Excellent!
+  **Merchant**: And your name?
+  
+  **Player**: I am just a humble traveler
+  
+  **Merchant**: Very well Traveler! May you live in interesting times!
+  
+  **Player**: We've arrived.
+  
+  **Merchant**: I see that we have. Here is your reward
+  
+  **Merchant**: And your name?
+  
+  **Player**: I am just a humble traveler
+  
+  **Merchant**: Very well Traveler! May your journies be pleasant!
+  
