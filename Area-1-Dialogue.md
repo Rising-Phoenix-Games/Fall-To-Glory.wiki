@@ -61,30 +61,21 @@
 
 <h3>Woodland Assassin Quest Part 3</h3>
       
-      **Player**: They are dead
+    **Player**: They are dead
 
-      **Assassin**: All of them?
+    **Assassin**: All of them?
 
-      **Player**:They are ALL dead
+    **Player**:They are ALL dead
 
-      **Assassin**: Quickly then, we must attack
+    **Assassin**: Quickly then, we must attack
 
-      **Player**: 
-  **Player**: They are dead
-
-  **Assassin**: All of them?
-
-  **Player**:They are ALL dead
-
-  **Assassin**: Quickly then, we must attack
-
-  **Player**: How many do I have
+    **Player**: How many do I have
   
-  **Assassin**: You've only got yourself. Dya think we would've stood on our wee toes with a standing army aimed to blast? Well if you do you're naught but daft
+    **Assassin**: You've only got yourself. Dya think we would've stood on our wee toes with a standing army aimed to blast? Well if you do you're naught but daft
   
-  **Player**: Cool off, It'll be done by dawn
+    **Player**: Cool off, It'll be done by dawn
   
-  **Assassin**: And Lad? Luck be with you.
+    **Assassin**: And Lad? Luck be with you.
 
   
   
