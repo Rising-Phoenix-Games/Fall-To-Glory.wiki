@@ -58,6 +58,7 @@
 **Children**: Mister! Mister! Got coin to spare? or munch to snack on?
   
 **Player**: Ignore
+
 **Player**: Not now kiddo, but wait a second. I'll be back
   
 **Guard**: State yer beeswax, scum
@@ -113,3 +114,5 @@
 *if player goes back to town*
 
 **Children**: Mister! Mister! Do you have some coin to spare?
+
+**Player**:Give Coin? y/n
