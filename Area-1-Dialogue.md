@@ -49,7 +49,7 @@
       **Player**: Consider it done. 
       **Player**: His death should be done later
 
-   <h3>Woodland Assassin On Quest Completion</h3>
+<h3>Woodland Assassin Quest Part 2</h3>
 
       **Player**: I have the key
 
@@ -57,4 +57,16 @@
       into the Town. 
 
       **Player**: Understood
+      **Player**: That knife needs a better wielder
 
+<h3>Woodland Assassin Quest Part 3</h3>
+      
+      **Player**: They are dead
+
+      **Assassin**: All of them?
+
+      **Player**:They are ALL dead
+
+      **Assassin**: Quickly then, we must attack
+
+      **Player**: 
